@@ -1,0 +1,25 @@
+{% extends 'restaurant/base.html' %}
+{% block content %}
+<h1>Commande confirmée</h1>
+<p>Merci pour votre commande !</p>
+<h3>Détails :</h3>
+<ul>
+    {% for plat in commande.plats.all %}
+    <li>{{ plat.nom }} - {{ plat.prix }} €</li>
+    {% endfor %}
+</ul>
+<p><strong>Total :</strong> {{ commande.total }} €</p>
+<a href="{% url 'menu' %}" class="btn btn-success">Retour au menu</a>
+{% endblock %}
+<p>Votre commande a été enregistrée avec succès.</p>
+<p>Vous pouvez consulter vos commandes passées dans votre espace client.</p>
+<p>Pour toute question, n'hésitez pas à nous contacter.</p>
+<p>Nous vous remercions de votre confiance et espérons vous revoir bientôt !</p>
+<p>Suivez-nous sur nos réseaux sociaux pour rester informé de nos nouveautés et promotions.</p>
+<p>À très bientôt dans notre restaurant !</p>
+<p>Votre satisfaction est notre priorité, n'hésitez pas à nous faire part de vos retours.</p>
+<p>Nous sommes impatients de vous accueillir à nouveau.</p>
+<p>Bon appétit !</p>
+<p>Votre commande sera prête dans les plus brefs délais.</p>
+<p>Nous vous souhaitons une excellente journée.</p>
+<p>Merci de choisir notre restaurant pour vos repas.</p>
